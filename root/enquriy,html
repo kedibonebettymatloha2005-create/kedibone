@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Involved - GreenFuture Initiative</title>
+    <!-- CSS file link (will be created in Part 2) -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ============================================ -->
+    <!-- HEADER SECTION: Logo and Navigation Menu     -->
+    <!-- ============================================ -->
+    <header>
+        <div class="header-container">
+            <!-- Logo Area -->
+            <div class="logo">
+                <h1>🌱 GreenFuture Initiative</h1>
+            </div>
+            
+            <!-- Navigation Menu -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="projects.html">Our Projects</a></li>
+                    <li><a href="enquiry.html" class="active">Get Involved</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================ -->
+    <!-- MAIN CONTENT SECTION                        -->
+    <!-- ============================================ -->
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <h1>Get Involved</h1>
+            <p>Become a part of the solution. Join us in building a greener future for all South Africans.</p>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- VOLUNTEER ENQUIRY FORM (Section 1)           -->
+        <!-- ============================================ -->
+        <section id="volunteer" class="enquiry-section volunteer-section">
+            <div class="container">
+                <h2>❤️ Volunteer With Us</h2>
+                <p>We're always looking for passionate individuals to join our team of volunteers. Whether you can dedicate a few hours a week or a few days a month, your contribution matters.</p>
+                
+                <h3>We need help with:</h3>
+                <ul>
+                    <li>🌳 Tree planting events</li>
+                    <li>🥬 Community garden maintenance</li>
+                    <li>📚 Educational workshops in schools</li>
+                    <li>📋 Administrative support</li>
+                    <li>📱 Social media and marketing</li>
+                    <li>📸 Photography and content creation</li>
+                </ul>
+                
+                <h3>Volunteer Benefits:</h3>
+                <ul>
+                    <li>✓ Make a tangible difference in your community</li>
+                    <li>✓ Gain valuable experience and skills</li>
+                    <li>✓ Meet like-minded people</li>
+                    <li>✓ Receive a certificate of appreciation</li>
+                    <li>✓ Letter of recommendation for students</li>
+                </ul>
+                
+                <!-- Volunteer Enquiry Form -->
+                <form action="#" method="POST" class="enquiry-form">
+                    <!-- Personal Information -->
+                    <fieldset>
+                        <legend>Personal Information</legend>
+                        
+                        <div class="form-group">
+                            <label for="vol-name">Full Name *</label>
+                            <input type="text" id="vol-name" name="name" placeholder="e.g., John Smith" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="vol-email">Email Address *</label>
+                            <input type="email" id="vol-email" name="email" placeholder="e.g., john@email.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="vol-phone">Phone Number</label>
+                            <input type="tel" id="vol-phone" name="phone" placeholder="e.g., 082 123 4567">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="vol-age">Age Group</label>
+                            <select id="vol-age" name="age">
+                                <option value="">Select your age group...</option>
+                                <option value="under-18">Under 18</option>
+                                <option value="18-25">18 - 25</option>
+                                <option value="26-35">26 - 35</option>
+                                <option value="36-50">36 - 50</option>
+                                <option value="50+">50+</option>
+                            </select>
+                        </div>
+                    </fieldset>
+
+                    <!-- Skills and Interests -->
+                    <fieldset>
+                        <legend>Skills &amp; Interests</legend>
+                        
+                        <div class="form-group">
+                            <label for="vol-skills">Skills and Experience</label>
+                            <textarea id="vol-skills" name="skills" rows="3" placeholder="Tell us about your skills, experience, and what you're passionate about..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="vol-availability">Availability</label>
+                            <select id="vol-availability" name="availability">
+                                <option value="">Select your availability...</option>
+                                <option value="weekdays">Weekdays (Mon-Fri)</option>
+                                <option value="weekends">Weekends (Sat-Sun)</option>
+                                <option value="evenings">Evenings (After 5 PM)</option>
+                                <option value="flexible">Flexible</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Interested Areas (Select all that apply)</label>
+                            <div class="checkbox-group">
+                                <label><input type="checkbox" name="interest" value="tree-planting"> Tree Planting</label>
+                                <label><input type="checkbox" name="interest" value="gardening"> Community Gardens</label>
+                                <label><input type="checkbox" name="interest" value="education"> Education &amp; Workshops</label>
+                                <label><input type="checkbox" name="interest" value="admin"> Administrative Support</label>
+                                <label><input type="checkbox" name="interest" value="social-media"> Social Media</label>
+                                <label><input type="checkbox" name="interest" value="events"> Event Coordination</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Additional Information -->
+                    <fieldset>
+                        <legend>Additional Information</legend>
+                        
+                        <div class="form-group">
+                            <label for="vol-message">Why do you want to volunteer with us?</label>
+                            <textarea id="vol-message" name="message" rows="4" placeholder="Share your motivation and any additional information..."></textarea>
+                        </div>
+                    </fieldset>
+                    
+                    <button type="submit" class="btn btn-primary">Submit Volunteer Enquiry</button>
+                    <p class="form-note"><small>* Required fields</small></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- SPONSOR ENQUIRY FORM (Section 2)             -->
+        <!-- ============================================ -->
+        <section id="sponsor" class="enquiry-section sponsor-section">
+            <div class="container">
+                <h2>🤝 Sponsor a Project</h2>
+                <p>Corporate partnerships are essential to our work. By sponsoring a project, your company can make a tangible impact on environmental sustainability in South Africa while fulfilling your Corporate Social Investment (CSI) mandates.</p>
+                
+                <h3>Sponsorship Opportunities:</h3>
+                <ul>
+                    <li><strong>🌳 Tree-Planting Campaign:</strong> Sponsor a community tree-planting event (from R10,000)</li>
+                    <li><strong>🥬 Community Gardens:</strong> Fund a garden that supports local families (from R25,000)</li>
+                    <li><strong>📚 Education Program:</strong> Support environmental education in schools (from R15,000)</li>
+                    <li><strong>🎪 Event Sponsorship:</strong> Sponsor our annual Green Future Summit (from R50,000)</li>
+                    <li><strong>🤝 General Partnership:</strong> Flexible partnership to support our core operations</li>
+                </ul>
+                
+                <h3>Sponsor Benefits:</h3>
+                <ul>
+                    <li>✓ Brand visibility on our website and marketing materials</li>
+                    <li>✓ Recognition at events and in our annual report</li>
+                    <li>✓ Opportunity for employee volunteer engagement</li>
+                    <li>✓ B-BBEE points for CSI contributions</li>
+                    <li>✓ Tax-deductible donation receipts</li>
+                    <li>✓ Impact reports and project updates</li>
+                </ul>
+                
+                <!-- Sponsor Enquiry Form -->
+                <form action="#" method="POST" class="enquiry-form">
+                    <!-- Company Information -->
+                    <fieldset>
+                        <legend>Company Information</legend>
+                        
+                        <div class="form-group">
+                            <label for="sp-company">Company Name *</label>
+                            <input type="text" id="sp-company" name="company" placeholder="e.g., GreenTech Solutions" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="sp-registration">Company Registration Number</label>
+                            <input type="text" id="sp-registration" name="registration" placeholder="e.g., 2020/123456/07">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="sp-industry">Industry</label>
+                            <select id="sp-industry" name="industry">
+                                <option value="">Select your industry...</option>
+                                <option value="technology">Technology</option>
+                                <option value="finance">Finance &amp; Banking</option>
+                                <option value="retail">Retail</option>
+                                <option value="manufacturing">Manufacturing</option>
+                                <option value="energy">Energy</option>
+                                <option value="consulting">Consulting</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </fieldset>
+
+                    <!-- Contact Person -->
+                    <fieldset>
+                        <legend>Contact Person</legend>
+                        
+                        <div class="form-group">
+                            <label for="sp-name">Contact Person Name *</label>
+                            <input type="text" id="sp-name" name="name" placeholder="e.g., Jane Doe" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="sp-position">Position/Title</label>
+                            <input type="text" id="sp-position" name="position" placeholder="e.g., CSR Manager">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="sp-email">Email Address *</label>
+                            <input type="email" id="sp-email" name="email" placeholder="e.g., jane@company.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="sp-phone">Phone Number</label>
+                            <input type="tel" id="sp-phone" name="phone" placeholder="e.g., 021 555 1234">
+                        </div>
+                    </fieldset>
+
+                    <!-- Sponsorship Details -->
+                    <fieldset>
+                        <legend>Sponsorship Details</legend>
+                        
+                        <div class="form-group">
+                            <label for="sp-interest">Project of Interest</label>
+                            <select id="sp-interest" name="interest">
+                                <option value="">Select a project...</option>
+                                <option value="tree-planting">🌳 Tree-Planting Campaign</option>
+                                <option value="community-garden">🥬 Community Garden Network</option>
+                                <option value="education">📚 Environmental Education Program</option>
+                                <option value="event">🎪 Annual Green Future Summit</option>
+                                <option value="general">🤝 General Partnership</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="sp-budget">Estimated Budget Range</label>
+                            <select id="sp-budget" name="budget">
+                                <option value="">Select budget range...</option>
+                                <option value="under-10k">Under R10,000</option>
+                                <option value="10k-25k">R10,000 - R25,000</option>
+                                <option value="25k-50k">R25,000 - R50,000</option>
+                                <option value="50k-100k">R50,000 - R100,000</option>
+                                <option value="100k+">R100,000+</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="sp-timeline">Proposed Timeline</label>
+                            <input type="text" id="sp-timeline" name="timeline" placeholder="e.g., Starting Q1 2027">
+                        </div>
+                    </fieldset>
+
+                    <!-- Additional Information -->
+                    <fieldset>
+                        <legend>Additional Information</legend>
+                        
+                        <div class="form-group">
+                            <label for="sp-message">Enquiry Message *</label>
+                            <textarea id="sp-message" name="message" rows="5" placeholder="Tell us about your company, why you're interested in partnering with us, and any specific requirements..." required></textarea>
+                        </div>
+                    </fieldset>
+                    
+                    <button type="submit" class="btn btn-primary">Submit Sponsorship Enquiry</button>
+                    <p class="form-note"><small>* Required fields</small></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================ -->
+    <!-- FOOTER SECTION                              -->
+    <!-- ============================================ -->
+    <footer>
+        <div class="footer-container">
+            <!-- Footer Contact Info -->
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>📞 021 555 1234</p>
+                <p>✉️ info@greenfuture.org.za</p>
+                <p>📍 123 Main Road, Cape Town</p>
+            </div>
+            
+            <!-- Footer Quick Links -->
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="projects.html">Our Projects</a></li>
+                    <li><a href="enquiry.html">Get Involved</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Footer Social Media -->
+            <div class="footer-section">
+                <h4>Stay Connected</h4>
+                <p>Follow us on social media for updates.</p>
+                <div class="social-links">
+                    <a href="#">Facebook</a> | 
+                    <a href="#">Instagram</a> | 
+                    <a href="#">Twitter</a> | 
+                    <a href="#">LinkedIn</a>
+                </div>
+                <p><small>Sign up for our newsletter to stay updated!</small></p>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 GreenFuture Initiative. All Rights Reserved.</p>
+            <p><small>Registered NPO: 2018/123456/08</small></p>
+        </div>
+    </footer>
+</body>
+</html>
